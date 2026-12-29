@@ -20,10 +20,6 @@ format:
 
 hooks:
 	@mkdir -p .git/hooks
-	@cat <<'EOF' > $(HOOK_FILE)
-#!/bin/sh
-set -e
-make format lint
-EOF
+	@printf '#!/bin/sh\nset -e\nmake format lint\n' > $(HOOK_FILE)
 	@chmod +x $(HOOK_FILE)
 	@echo "Installed git pre-commit hook -> $(HOOK_FILE)"

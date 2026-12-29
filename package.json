@@ -1,11 +1,12 @@
 {
   "name": "overflow-fixer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A lightweight Manifest V3 extension that hunts down DOM nodes causing horizontal overflow and constrains them so pages stop spawning annoying horizontal scrollbars. When the script runs, it flashes a tiny emoji badge so you know the fix did its thing.",
   "main": "content.js",
   "scripts": {
     "lint": "biome lint .",
-    "format": "biome format --write ."
+    "format": "biome format --write .",
+    "build": "make package"
   },
   "repository": {
     "type": "git",
